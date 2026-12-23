@@ -1,16 +1,22 @@
-## Hi there 👋
+# Muhammad Taha Sultan
 
-<!--
-**MuhammadTahaSultan020/MuhammadTahaSultan020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BS Bioinformatics student at Quaid-i-Azam University, Islamabad, Pakistan**
 
-Here are some ideas to get you started:
+Bioinformatics projects in genomics pipelines, variant calling, antimicrobial resistance (AMR) detection, and machine learning for biological sequences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **E. coli variant calling** — End-to-end pipeline on E. coli sequencing data with FastQC, fastp, BWA and bcftools; 34,384 variants identified.
+- **E. coli AMR detection** — Detecting antimicrobial resistance genes in E. coli genomic data.
+- **E. coli Nextflow pipeline** — Reproducible genomics workflow built with Nextflow.
+- **CTCF motif CNN** — Convolutional neural network for CTCF motif / binding-site prediction in Python.
+- **Heart tissue illness vs sudden death** — Machine-learning classification project in Python.
+- **Bioinformatics Linux practice** — Hands-on Linux, Bash, Conda, SSH, SLURM and Docker for bioinformatics.
+
+## Skills
+
+Python · Bash · Linux · Conda · Docker · SLURM · Nextflow · FastQC · fastp · BWA · bcftools · MySQL
+
+## About
+
+Muhammad Taha Sultan is a bioinformatics student at Quaid-i-Azam University (QAU), Islamabad, interested in genomics, variant analysis, AMR surveillance and machine learning in biology.
