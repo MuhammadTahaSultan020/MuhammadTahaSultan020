@@ -2,12 +2,13 @@
 
 **BS Bioinformatics student at Quaid-i-Azam University, Islamabad, Pakistan**
 
-Bioinformatics projects in genomics pipelines, variant calling, antimicrobial resistance (AMR) detection, and machine learning for biological sequences.
+Bioinformatics projects in genomics pipelines, variant calling, antimicrobial resistance (AMR) detection, and cancer genomics AI, machine learning for biological sequences.
 
 🌐 **Website:** [Muhammad Taha Sultan — Bioinformatics at Quaid-i-Azam University](https://muhammadtahasultan020.github.io/)
 
 ## Featured projects
 
+- **[VariantScope — cancer genomics AI](https://github.com/MuhammadTahaSultan020/variantscope)** — Leakage-aware prediction of missense variant pathogenicity from 67,382 ClinVar variants across 7,510 genes; LightGBM AUROC 0.757 under gene-disjoint evaluation. [Project page](https://muhammadtahasultan020.github.io/variantscope.html)
 - **[E. coli variant calling](https://github.com/MuhammadTahaSultan020/-Ecoli-variant-calling)** — End-to-end pipeline on E. coli sequencing data with FastQC, fastp, BWA and bcftools; 34,384 variants identified.
 - **[Genomic detection of antimicrobial resistance in E. coli](https://github.com/MuhammadTahaSultan020/ecoli-amr-detection)** — Assembly-based AMR screening (SPAdes + AMRFinderPlus) validated against a negative control and a published multidrug-resistant clinical isolate; 100% concordance with the published resistance profile.
 - **[E. coli Nextflow pipeline](https://github.com/MuhammadTahaSultan020/ecoli-nextflow-pipeline)** — Reproducible Nextflow rebuild of the variant-calling pipeline with per-process Conda environments and resumability.
@@ -17,7 +18,7 @@ Bioinformatics projects in genomics pipelines, variant calling, antimicrobial re
 
 ## Skills
 
-Python · Bash · Linux · R · Nextflow · Conda · Docker · SLURM · FastQC · fastp · BWA · bcftools · SPAdes · AMRFinderPlus · DESeq2 · PyTorch · scikit-learn · MySQL
+Python · Bash · Linux · R · Nextflow · Conda · Docker · SLURM · FastQC · fastp · BWA · bcftools · SPAdes · AMRFinderPlus · DESeq2 · PyTorch · scikit-learn · LightGBM · ClinVar · MySQL
 
 ## About
 
