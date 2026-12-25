@@ -23,7 +23,4 @@ Python · Bash · Linux · R · Nextflow · Conda · Docker · SLURM · FastQC �
 
 Muhammad Taha Sultan is a bioinformatics student at Quaid-i-Azam University (QAU), Islamabad, interested in genomics, variant analysis, AMR surveillance and machine learning in biology.
 
-📧 mtaha.42413020@ncb.qau.edu.pk · 🌐 [muhammadtahasultan020.github.io](https://muhammadtahasultan020.github.io/)
-
-- LinkedIn: https://www.linkedin.com/in/muhammad-taha-sultan-a680b4331/
-- ORCID: https://orcid.org/0009-0004-8849-6334
+🌐 [muhammadtahasultan020.github.io](https://muhammadtahasultan020.github.io/)
